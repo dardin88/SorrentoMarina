@@ -1,5 +1,5 @@
 # Use Tomcat 10 with JRE 25 (supports Jakarta EE 10)
-FROM tomcat:jre25-temurin-noble
+FROM tomcat:jre25-temurin-resolute
 
 # Remove default webapps
 RUN rm -rf /usr/local/tomcat/webapps/*
