@@ -13,6 +13,7 @@ RUN mkdir -p /usr/local/tomcat/logs
 # Set environment variables
 ENV CATALINA_OPTS="-Xmx1024m -Xms512m -server"
 ENV JAVA_OPTS="-Djava.awt.headless=true -Djava.security.egd=file:/dev/./urandom"
+ENV DB_TYPE=sqlite
 
 # Expose port 8080
 EXPOSE 8080
